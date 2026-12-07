@@ -148,7 +148,7 @@ function Overview({ s }: { s: Summary | null }) {
       </section>
 
       <section className="wrap section">
-        <div className="section-head"><h2 className="serif">Three goals</h2><span className="meta">Each one has a behavior I can count and a way to check the result</span></div>
+        <div className="section-head"><h2 className="serif">Three goals</h2></div>
         <div className="grid grid-3">
           <div className="card">
             <div className="label">Goal 1</div>
